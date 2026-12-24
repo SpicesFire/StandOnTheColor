@@ -6,6 +6,10 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
+## New in 1.0.1
+- **Crash fixed**: rounds no longer crash the game when ScalableLux (or another mod that replaces the light engine) is installed.
+- **Correct light** after the world comes back, also with these mods.
+
 ## New in 1.0.0
 - **The color roulette**: one color for everybody, once a minute.
 - **The hole**: every other block within 5 chunks disappears, from the sky down to bedrock.
