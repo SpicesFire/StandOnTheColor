@@ -6,17 +6,12 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
-## New in 1.0.1
-- **Crash fixed**: rounds no longer crash the game when ScalableLux (or another mod that replaces the light engine) is installed.
-- **Correct light** after the world comes back, also with these mods.
-
-## New in 1.0.0
-- **The color roulette**: one color for everybody, once a minute.
-- **The hole**: every other block within 5 chunks disappears, from the sky down to bedrock.
-- **The way back**: chests, animals and paintings return. Blocks you placed in the hole stay.
-- **Fair colors**, **faster rounds** and a **permanent mode** for the brave.
-- **Crash safe**: the area is saved to disk before a single block disappears.
-- **12 builds**: Fabric, NeoForge and Forge, from 1.20.1 to 26.4.
+## New in 1.1.0
+- **Letter mode**: `/sotc mode letter` calls a letter instead of a color. Stand on a block that starts with it. A block of diamond is safe on B and on D.
+- **Flowers count**: a poppy keeps you safe on red, because the block under it stays too. You can even plant one at the last second.
+- **Clickable menu**: `/sotc menu` shows every setting as buttons in the chat. Players need no mod for it.
+- **Scores and streaks**: how many rounds in a row can you survive? `/sotc score` shows the best players of the world.
+- **`/sotc check`**: look at a block and see which colors and letters it counts as.
 
 ## How a round goes
 
@@ -34,31 +29,36 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | Command | What it does |
 |---|---|
 | `/sotc start` · `/sotc stop` | Starts the game, or stops it and brings the world back at once |
-| `/sotc now [color]` | Calls a color right now |
+| `/sotc menu` | All settings as buttons in the chat |
+| `/sotc mode <color/letter>` | Play with colors or with letters |
+| `/sotc now [color or letter]` | Starts a round right now |
+| `/sotc check` | Which colors and letters the block you look at counts as (for everybody) |
+| `/sotc score` | The best streaks of this world (for everybody); `/sotc score reset` clears them |
 | `/sotc interval <seconds>` | Time between rounds (default 60) |
 | `/sotc search <seconds>` | Time to find the color (default 10) |
 | `/sotc gone <seconds>` | How long the world stays gone (default 10) |
 | `/sotc radius <chunks>` | Radius around every player (default 5, up to 8) |
 | `/sotc fair <true/false>` | Only call colors that can be found nearby or are carried |
 | `/sotc faster <rounds>` | One second less every N rounds (0 = off) |
-| `/sotc restore <true/false>` | `false` is permanent mode: what is gone is gone |
+| `/sotc restore <true/false>` | `false` is permanent mode: what is gone is gone. It is not a button in the menu, so nobody turns it on by accident |
 
-Commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`.
+The other commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`.
 
 ## Highlights
 - **All 16 colors**, sorted the way a player sees them: diamond ore is light blue, sand is yellow, pumpkins are orange. Blocks from other mods are sorted automatically.
-- **Fair rolls**: only colors you can find nearby or carry with you are called. Turn it off if you want it harder.
+- **Two games in one**: colors or letters. In letter mode the English block names count, the same for everybody on the server.
+- **Fair rolls**: only colors and letters you can find nearby or carry with you are called. Turn it off if you want it harder.
 - **Your world comes back**: chests keep their items, animals return to their places, item frames and paintings stay on the wall.
 - **Crash safe**: if the game closes in the middle of a round, the world is repaired the next time you open it.
 - **Faster and faster**: `/sotc faster 3` takes one second away every 3 rounds, until nobody is left standing.
 - **Permanent mode**: `/sotc restore false`. Make a backup first.
-- **Multiplayer**: one color for everybody. Only the server needs the mod; players can join without it.
+- **Multiplayer**: one color or letter for everybody, and a streak for each player. Only the server needs the mod; players can join without it.
 - **Offline**: the mod never connects to the internet and downloads nothing.
 
 ## Requirements
-- **Fabric**: Minecraft 26.4, 26.3, 26.1.2, 1.21.10, 1.21.1 or 1.20.1, with Fabric Loader and **Fabric API**
-- **NeoForge**: Minecraft 26.4, 26.3 or 1.21.1
-- **Forge**: Minecraft 26.4, 26.3 or 1.20.1
+- **Fabric**: Minecraft 26.4.1, 26.4, 26.3, 26.1.2, 1.21.10, 1.21.1 or 1.20.1, with Fabric Loader and **Fabric API**
+- **NeoForge**: Minecraft 26.4.1, 26.4, 26.3 or 1.21.1
+- **Forge**: Minecraft 26.4.1, 26.4, 26.3 or 1.20.1
 - In multiplayer only the server needs the mod.
 
 ## Languages
