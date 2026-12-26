@@ -6,6 +6,9 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
+## New in 1.1.1
+- **More Minecraft versions**: 26.2, 1.21.11 and 1.21.8 on Fabric and NeoForge, 26.2 on Forge. On Fabric also 26.1, 26.1.1, 1.21.6, 1.21.7 and 1.21.9.
+
 ## New in 1.1.0
 - **Letter mode**: `/sotc mode letter` calls a letter instead of a color. Stand on a block that starts with it. A block of diamond is safe on B and on D.
 - **Flowers count**: a poppy keeps you safe on red, because the block under it stays too. You can even plant one at the last second.
@@ -56,9 +59,9 @@ The other commands need operator rights. In single player the owner of the world
 - **Offline**: the mod never connects to the internet and downloads nothing.
 
 ## Requirements
-- **Fabric**: Minecraft 26.4.1, 26.4, 26.3, 26.1.2, 1.21.10, 1.21.1 or 1.20.1, with Fabric Loader and **Fabric API**
-- **NeoForge**: Minecraft 26.4.1, 26.4, 26.3 or 1.21.1
-- **Forge**: Minecraft 26.4.1, 26.4, 26.3 or 1.20.1
+- **Fabric**: Minecraft 26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6, 1.21.1 or 1.20.1, with Fabric Loader and **Fabric API**
+- **NeoForge**: Minecraft 26.4.1, 26.4, 26.3, 26.2, 1.21.11, 1.21.8 or 1.21.1
+- **Forge**: Minecraft 26.4.1, 26.4, 26.3, 26.2 or 1.20.1
 - In multiplayer only the server needs the mod.
 
 ## Languages
