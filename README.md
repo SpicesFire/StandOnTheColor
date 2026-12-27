@@ -2,12 +2,22 @@
 
 [![DISCORD](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YF63R9dpPZ) [![WEBSITE](https://img.shields.io/badge/WEBSITE-F08A1D?style=for-the-badge&logo=googlechrome&logoColor=white)](https://spicesfire.com/standonthecolor/) [![MORE MODS](https://img.shields.io/badge/MORE%20MODS-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://spicesfire.com/#mods) [![REPORT A BUG](https://img.shields.io/badge/REPORT%20A%20BUG-D83B3B?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YF63R9dpPZ)
 
-**A random color is called. You have 10 seconds to stand on it.** Then everything else is gone, all the way down to the void. Orange? Run to that pumpkin. Light blue? There must be diamonds somewhere below you. Magenta? Pick a flower, make dye, color some wool and jump on it.
+**The color roulette that lies to you.** A random color is called and you have 10 seconds to stand on it. Then everything else is gone, all the way down to the void. Orange? Run to that pumpkin. Light blue? There must be diamonds somewhere below you. Magenta? Pick a flower, make dye, color some wool and jump on it.
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
-## New in 1.1.1
-- **More Minecraft versions**: 26.2, 1.21.11 and 1.21.8 on Fabric and NeoForge, 26.2 on Forge. On Fabric also 26.1, 26.1.1, 1.21.6, 1.21.7 and 1.21.9.
+## New in 1.2.0: the roulette lies
+
+| Round | What happens |
+|---|---|
+| **Trick** | The screen says **GREEN** in red letters. Follow the word or the ink? The rule changes every time, and nobody tells you whether you are right. |
+| **Reverse** | Do **not** stand on the called color. It goes, together with the ground under it. |
+| **Own colors** | Every player gets a different color. Stand on somebody else's and you fall. |
+| **Revenge** | Whoever fell chooses the next color. |
+
+After the first two rounds about every third or fourth round is one of these. Own colors and revenge need at least two players. `/sotc tricks false` turns them all off.
+
+**Also new: a plugin for Paper servers**, from 1.20.6 to 26.4.1.
 
 ## New in 1.1.0
 - **Letter mode**: `/sotc mode letter` calls a letter instead of a color. Stand on a block that starts with it. A block of diamond is safe on B and on D.
@@ -35,6 +45,9 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | `/sotc menu` | All settings as buttons in the chat |
 | `/sotc mode <color/letter>` | Play with colors or with letters |
 | `/sotc now [color or letter]` | Starts a round right now |
+| `/sotc tricks <true/false>` | Trick rounds on or off |
+| `/sotc now <trick/reverse/own>` | Starts such a round right now |
+| `/sotc pick <color or letter>` | Revenge: the player who fell chooses (for everybody) |
 | `/sotc check` | Which colors and letters the block you look at counts as (for everybody) |
 | `/sotc score` | The best streaks of this world (for everybody); `/sotc score reset` clears them |
 | `/sotc interval <seconds>` | Time between rounds (default 60) |
@@ -45,7 +58,7 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | `/sotc faster <rounds>` | One second less every N rounds (0 = off) |
 | `/sotc restore <true/false>` | `false` is permanent mode: what is gone is gone. It is not a button in the menu, so nobody turns it on by accident |
 
-The other commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`.
+The other commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`. On Paper the file is `plugins/StandOnTheColor/standonthecolor.json`, and the permission `standonthecolor.admin` allows the settings without operator rights.
 
 ## Highlights
 - **All 16 colors**, sorted the way a player sees them: diamond ore is light blue, sand is yellow, pumpkins are orange. Blocks from other mods are sorted automatically.
@@ -62,6 +75,7 @@ The other commands need operator rights. In single player the owner of the world
 - **Fabric**: Minecraft 26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6, 1.21.1 or 1.20.1, with Fabric Loader and **Fabric API**
 - **NeoForge**: Minecraft 26.4.1, 26.4, 26.3, 26.2, 1.21.11, 1.21.8 or 1.21.1
 - **Forge**: Minecraft 26.4.1, 26.4, 26.3, 26.2 or 1.20.1
+- **Paper**: Minecraft 26.4.1, 26.3, 26.2, 26.1.2, 1.21.11, 1.21.10, 1.21.8, 1.21.1 or 1.20.6. Put the file into the `plugins` folder. The Paper files are on [the website](https://spicesfire.com/standonthecolor/) and on [GitHub](https://github.com/SpicesFire/StandOnTheColor/releases)
 - In multiplayer only the server needs the mod.
 
 ## Languages
