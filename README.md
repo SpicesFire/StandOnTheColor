@@ -6,7 +6,13 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
-## New in 1.2.0: the roulette lies
+## New in 1.2.1
+- **Wool islands**: now and then a color is called that nobody has nearby. Small islands of that wool appear around you. Run!
+- **More different colors**: what has not been called for a while comes up more often.
+- **Faster and faster**: every 5 rounds you get one second less, down to 4 seconds.
+- **No more boat trick**: the boat comes back from the void, the player in it does not.
+
+## Trick rounds: the roulette lies
 
 | Round | What happens |
 |---|---|
@@ -17,9 +23,9 @@ Ten seconds later the world comes back, and the next roulette starts spinning.
 
 After the first two rounds about every third or fourth round is one of these. Own colors and revenge need at least two players. `/sotc tricks false` turns them all off.
 
-**Also new: a plugin for Paper servers**, from 1.20.6 to 26.4.1.
+**Running a server?** There is also a plugin for Paper, from 1.20.6 to 26.4.1.
 
-## New in 1.1.0
+## More ways to play
 - **Letter mode**: `/sotc mode letter` calls a letter instead of a color. Stand on a block that starts with it. A block of diamond is safe on B and on D.
 - **Flowers count**: a poppy keeps you safe on red, because the block under it stays too. You can even plant one at the last second.
 - **Clickable menu**: `/sotc menu` shows every setting as buttons in the chat. Players need no mod for it.
@@ -55,7 +61,8 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | `/sotc gone <seconds>` | How long the world stays gone (default 10) |
 | `/sotc radius <chunks>` | Radius around every player (default 5, up to 8) |
 | `/sotc fair <true/false>` | Only call colors that can be found nearby or are carried |
-| `/sotc faster <rounds>` | One second less every N rounds (0 = off) |
+| `/sotc islands <0-100>` | How many of 100 normal rounds call a color nobody has nearby, with wool islands to run to (default 25, 0 = off) |
+| `/sotc faster <rounds>` | One second less every N rounds, down to 4 seconds (default 5, 0 = off) |
 | `/sotc restore <true/false>` | `false` is permanent mode: what is gone is gone. It is not a button in the menu, so nobody turns it on by accident |
 
 The other commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`. On Paper the file is `plugins/StandOnTheColor/standonthecolor.json`, and the permission `standonthecolor.admin` allows the settings without operator rights.
@@ -63,10 +70,10 @@ The other commands need operator rights. In single player the owner of the world
 ## Highlights
 - **All 16 colors**, sorted the way a player sees them: diamond ore is light blue, sand is yellow, pumpkins are orange. Blocks from other mods are sorted automatically.
 - **Two games in one**: colors or letters. In letter mode the English block names count, the same for everybody on the server.
-- **Fair rolls**: only colors and letters you can find nearby or carry with you are called. Turn it off if you want it harder.
+- **Fair rolls**: only colors and letters you can find nearby or carry with you are called; the rest gets wool islands. Turn it off if you want it harder.
 - **Your world comes back**: chests keep their items, animals return to their places, item frames and paintings stay on the wall.
 - **Crash safe**: if the game closes in the middle of a round, the world is repaired the next time you open it.
-- **Faster and faster**: `/sotc faster 3` takes one second away every 3 rounds, until nobody is left standing.
+- **Harder on request**: `/sotc faster 3` takes one second away every 3 rounds instead of every 5.
 - **Permanent mode**: `/sotc restore false`. Make a backup first.
 - **Multiplayer**: one color or letter for everybody, and a streak for each player. Only the server needs the mod; players can join without it.
 - **Offline**: the mod never connects to the internet and downloads nothing.
