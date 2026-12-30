@@ -6,9 +6,10 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
-## New in 1.2.2
+## New in 1.2
 - **Clue rounds**: the screen says "Creeper", "Santa's beard" or "Black + White". Which color is that? Run!
 - **Try it in Creative**: `/sotc creative true` lets you test rounds in Creative and watch them in Spectator, without points.
+- **Forge 1.20.1**: since 1.2.3 players without the mod can join your server there too.
 
 ## Trick rounds: the roulette lies
 
