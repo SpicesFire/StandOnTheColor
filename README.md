@@ -6,17 +6,16 @@
 
 Ten seconds later the world comes back, and the next roulette starts spinning.
 
-## New in 1.2.1
-- **Wool islands**: now and then a color is called that nobody has nearby. Small islands of that wool appear around you. Run!
-- **More different colors**: what has not been called for a while comes up more often.
-- **Faster and faster**: every 5 rounds you get one second less, down to 4 seconds.
-- **No more boat trick**: the boat comes back from the void, the player in it does not.
+## New in 1.2.2
+- **Clue rounds**: the screen says "Creeper", "Santa's beard" or "Black + White". Which color is that? Run!
+- **Try it in Creative**: `/sotc creative true` lets you test rounds in Creative and watch them in Spectator, without points.
 
 ## Trick rounds: the roulette lies
 
 | Round | What happens |
 |---|---|
 | **Trick** | The screen says **GREEN** in red letters. Follow the word or the ink? The rule changes every time, and nobody tells you whether you are right. |
+| **Clue** | The screen says **Creeper**, not green. Work out which color is meant, then run. |
 | **Reverse** | Do **not** stand on the called color. It goes, together with the ground under it. |
 | **Own colors** | Every player gets a different color. Stand on somebody else's and you fall. |
 | **Revenge** | Whoever fell chooses the next color. |
@@ -52,7 +51,7 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | `/sotc mode <color/letter>` | Play with colors or with letters |
 | `/sotc now [color or letter]` | Starts a round right now |
 | `/sotc tricks <true/false>` | Trick rounds on or off |
-| `/sotc now <trick/reverse/own>` | Starts such a round right now |
+| `/sotc now <trick/clue/reverse/own>` | Starts such a round right now |
 | `/sotc pick <color or letter>` | Revenge: the player who fell chooses (for everybody) |
 | `/sotc check` | Which colors and letters the block you look at counts as (for everybody) |
 | `/sotc score` | The best streaks of this world (for everybody); `/sotc score reset` clears them |
@@ -63,6 +62,7 @@ Open a world and click **[▶ START]** in the chat, or type `/sotc start`. The m
 | `/sotc fair <true/false>` | Only call colors that can be found nearby or are carried |
 | `/sotc islands <0-100>` | How many of 100 normal rounds call a color nobody has nearby, with wool islands to run to (default 25, 0 = off) |
 | `/sotc faster <rounds>` | One second less every N rounds, down to 4 seconds (default 5, 0 = off) |
+| `/sotc creative <true/false>` | Rounds also run in Creative, and in Spectator when nobody else plays. For testing: no points (default false) |
 | `/sotc restore <true/false>` | `false` is permanent mode: what is gone is gone. It is not a button in the menu, so nobody turns it on by accident |
 
 The other commands need operator rights. In single player the owner of the world can always use them, also with cheats off. More settings, such as disabled colors and your own block colors, are in `config/standonthecolor.json`. On Paper the file is `plugins/StandOnTheColor/standonthecolor.json`, and the permission `standonthecolor.admin` allows the settings without operator rights.
